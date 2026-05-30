@@ -1,0 +1,6 @@
+interface:
+  display_name: "上傳Skill到GitHub"
+  short_description: "檢查並發布 Codex Skill 到 GitHub"
+  default_prompt: "Use $upload-skill-to-github to publish a Codex Skill to GitHub with safety checks and Skill Installer instructions."
+policy:
+  allow_implicit_invocation: true
